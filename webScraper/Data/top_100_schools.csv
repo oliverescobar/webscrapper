@@ -1,0 +1,101 @@
+rank,university_name,abbreviation,football_program,athletics_site_url
+1,Indiana University Bloomington,IU,Indiana Hoosiers football,https://iuhoosiers.com/sports/football/roster
+2,The Ohio State University,OSU,Ohio State Buckeyes football,https://ohiostatebuckeyes.com/sports/football/roster
+3,University of Notre Dame,ND,Notre Dame Fighting Irish football
+4,University of Oregon,UO,Oregon Ducks football,https://goducks.com/sports/football
+5,Texas Tech University,TTU,Texas Tech Red Raiders football,https://texastech.com/sports/football/roster
+6,University of Miami,UM,Miami Hurricanes football
+7,The University of Utah,Utah,Utah Utes football, https://utahutes.com/sports/football/roster
+8,University of Georgia,UGA,Georgia Bulldogs football, https://georgiadogs.com/sports/football/roster
+9,The University of Alabama,UA,Alabama Crimson Tide football, https://rolltide.com/sports/football/roster
+10,The University of Mississippi,UMiss,Ole Miss Rebels football, https://olemisssports.com/sports/football/roster
+11,Texas A&M University,TAMU,Texas A&M Aggies football,https://12thman.com/sports/football/roster
+12,University of Iowa,UI,Iowa Hawkeyes football,https://hawkeyesports.com/sports/football/roster
+13,University of Southern California,USC,USC Trojans football,https://usctrojans.com/sports/football/roster
+14,The University of Texas at Austin,UT,Texas Longhorns football,https://texaslonghorns.com/sports/football/roster
+15,The Pennsylvania State University,PSU,Penn State Nittany Lions football, https://gopsusports.com/sports/football/roster#coaches
+16,Vanderbilt University,VU,Vanderbilt Commodores football,https://vucommodores.com/sports/football/roster/
+17,The University of Oklahoma,OU,Oklahoma Sooners football,https://soonersports.com/sports/football/roster
+18,University of Washington,UW,Washington Huskies football,https://gohuskies.com/sports/football/roster?sort=position
+19,Brigham Young University,BYU,BYU Cougars football,https://byucougars.com/sports/football/roster
+20,University of Michigan,UMich,Michigan Wolverines football,https://mgoblue.com/sports/football/roster
+21,The University of Tennessee,UTK,Tennessee Volunteers football,https://utsports.com/sports/football/roster
+22,University of Missouri,MU,Missouri Tigers football,https://mutigers.com/sports/football/roster
+23,Southern Methodist University,SMU,SMU Mustangs football,https://smumustangs.com/sports/football/roster
+24,University of Illinois Urbana-Champaign,UIUC,Illinois Fighting Illini football,https://fightingillini.com/sports/2015/6/13/football_coaches
+25,Louisiana State University,LSU,LSU Tigers football,https://lsusports.net/sports/fb/roster/
+26,Florida State University,FSU,Florida State Seminoles football,https://seminoles.com/sports/football/roster
+27,Auburn University,Auburn,Auburn Tigers football,https://auburntigers.com/sports/football/roster
+28,Clemson University,Clemson,Clemson Tigers football,https://clemsontigers.com/sports/football/roster#coaches
+29,University of Arizona,UAz,Arizona Wildcats football,https://arizonawildcats.com/sports/football/coaches
+30,University of Louisville,UofL,Louisville Cardinals football,https://gocards.com/sports/football/roster
+31,University of Florida,UF,Florida Gators football, https://floridagators.com/sports/football/roster
+32,University of South Florida,USF,South Florida Bulls football,https://gousfbulls.com/sports/football/roster#sidearm-roster-coaches
+33,University of Pittsburgh,Pitt,Pittsburgh Panthers football, https://pittsburghpanthers.com/sports/football/roster
+34,James Madison University,JMU,James Madison Dukes football,https://jmusports.com/sports/football/roster
+35,University of South Carolina,USC,South Carolina Gamecocks football,https://gamecocksonline.com/sports/football/roster/
+36,Texas Christian University,TCU,TCU Horned Frogs football,https://gofrogs.com/sports/football/roster
+37,Iowa State University,ISU,Iowa State Cyclones football,https://cyclones.com/sports/football/roster
+38,Georgia Institute of Technology,GT,Georgia Tech Yellow Jackets football, https://ramblinwreck.com/sports/m-footbl/roster/
+39,University of Virginia,UVA,Virginia Cavaliers football,https://virginiasports.com/sports/football/roster#coaches
+40,University of Nebraska–Lincoln,UNL,Nebraska Cornhuskers football,https://huskers.com/sports/football/roster
+41,Kansas State University,KSU,Kansas State Wildcats football, https://www.kstatesports.com/sports/football/roster
+42,University of Arkansas,UARK,Arkansas Razorbacks football, https://arkansasrazorbacks.com/sport/m-footbl/roster/#coaches
+43,Arizona State University,ASU,Arizona State Sun Devils football, https://meangreensports.com/sports/football/roster
+44,University of North Texas,UNT,North Texas Mean Green football
+45,North Carolina State University,NC State,NC State Wolfpack football
+46,Duke University,Duke,Duke Blue Devils football
+47,University of Cincinnati,UC,Cincinnati Bearcats football
+48,University of Houston,UH,Houston Cougars football
+49,University of Kansas,KU,Kansas Jayhawks football
+50,Mississippi State University,MSU,Mississippi State Bulldogs football
+51,Northwestern University,NU,Northwestern Wildcats football
+52,Baylor University,BU,Baylor Bears football
+53,University of Kentucky,UK,Kentucky Wildcats football
+54,University of Wisconsin–Madison,UW,Wisconsin Badgers football
+55,University of Toledo,UT,Toledo Rockets football
+56,East Carolina University,ECU,East Carolina Pirates football
+57,Old Dominion University,ODU,Old Dominion Monarchs football
+58,Rutgers University–New Brunswick,Rutgers,Rutgers Scarlet Knights football
+59,University of Minnesota Twin Cities,UMN,Minnesota Golden Gophers football
+60,Boise State University,BSU,Boise State Broncos football
+61,Wake Forest University,WFU,Wake Forest Demon Deacons football
+62,Tulane University,Tulane,Tulane Green Wave football
+63,Michigan State University,MSU,Michigan State Spartans football
+64,United States Naval Academy,Navy,Navy Midshipmen football
+65,University of Memphis,Memphis,Memphis Tigers football
+66,University of Central Florida,UCF,UCF Knights football
+67,The University of Texas at San Antonio,UTSA,UTSA Roadrunners football
+68,Washington State University,WSU,Washington State Cougars football
+69,San Diego State University,SDSU,San Diego State Aztecs football
+70,University of California, UCLA,UCLA Bruins football
+71,University of Maryland, UMD,Maryland Terrapins football
+72,Virginia Polytechnic Institute and State University,VT,Virginia Tech Hokies football
+73,University of Nevada, UNLV,UNLV Rebels football
+74,West Virginia University,WVU,West Virginia Mountaineers football
+75,University of Colorado Boulder,CU,Colorado Buffaloes football
+76,United States Military Academy,Army,Army Black Knights football
+77,University of California, Cal,California Golden Bears football
+78,California State University, Fresno State,Fresno State Bulldogs football
+79,Boston College,BC,Boston College Eagles football
+80,Texas State University,TXST,Texas State Bobcats football
+81,Purdue University,Purdue,Purdue Boilermakers football
+82,Stanford University,Stanford,Stanford Cardinal football
+83,University of Connecticut,UConn,UConn Huskies football
+84,Ohio University,Ohio,Ohio Bobcats football
+85,The University of New Mexico,UNM,New Mexico Lobos football
+86,Western Michigan University,WMU,Western Michigan Broncos football
+87,Utah State University,USU,Utah State Aggies football
+88,University of Hawaiʻi at Mānoa,UH,Hawaiʻi Rainbow Warriors football
+89,University of North Carolina at Chapel Hill,UNC,North Carolina Tar Heels football
+90,Syracuse University,SU,Syracuse Orange football
+91,Western Kentucky University,WKU,Western Kentucky Hilltoppers football
+92,Louisiana Tech University,LA Tech,Louisiana Tech Bulldogs football
+93,Miami University (Ohio),Miami (OH),Miami RedHawks football
+94,United States Air Force Academy,Air Force,Air Force Falcons football
+95,Troy University,Troy,Troy Trojans football
+96,Marshall University,Marshall,Marshall Thundering Herd football
+97,Temple University,Temple,Temple Owls football
+98,Kennesaw State University,KSU,Kennesaw State Owls football
+99,Liberty University,Liberty,Liberty Flames football
+100,The University of Southern Mississippi,USM,Southern Miss Golden Eagles footbal
